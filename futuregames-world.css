@@ -1,0 +1,38 @@
+.futuregames-case{padding:clamp(24px,5vw,76px);color:var(--text,#eeeeda)}
+.futuregames-case [hidden]{display:none}
+.futuregames-label{font-size:.875rem;letter-spacing:.13em;font-weight:700;line-height:1.6}
+.futuregames-head{max-width:900px;margin-bottom:32px}
+.futuregames-head h2{font-size:clamp(40px,6.2vw,86px);line-height:1.08;letter-spacing:-.045em;margin:20px 0 24px;overflow-wrap:normal}
+.futuregames-head>p:last-child{font-size:clamp(18px,1.8vw,24px);line-height:1.65;max-width:760px}
+.futuregames-film{margin:0}
+.futuregames-film-start{display:flex;width:100%;aspect-ratio:16/9;align-items:center;justify-content:center;flex-direction:column;gap:18px;border:1px solid rgba(238,238,218,.25);background:linear-gradient(transparent,rgba(0,0,0,.2)),url('assets/cases/futuregames-world-poster.webp') center/cover;color:#fff;cursor:pointer;font:inherit}
+.futuregames-film-start>span{display:grid;place-items:center;width:72px;height:72px;border:1px solid #fff;border-radius:50%;background:#21392ded;padding-left:4px;font-size:26px}
+.futuregames-film-start strong{font-size:.875rem;letter-spacing:.08em;padding:12px 18px;background:#21392df5}
+.futuregames-film-start:hover>span{background:#405b42}
+.futuregames-film video{display:block;width:100%;aspect-ratio:16/9;background:#101711;object-fit:contain}
+.futuregames-film figcaption,.futuregames-figure figcaption{font-size:.9375rem;line-height:1.65;margin:16px 0 0;max-width:850px}
+.futuregames-chapters{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.futuregames-chapters button{padding:12px 18px;min-height:44px;background:transparent;color:inherit;border:1px solid rgba(238,238,218,.6);font:inherit;font-size:.9375rem;cursor:pointer}
+.futuregames-chapters button:hover{background:#dedfd5;color:#213629}
+.futuregames-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:44px;padding:28px 0;border-top:1px solid #aeb8a54d;border-bottom:1px solid #aeb8a54d}
+.futuregames-facts p{margin:0;line-height:1.75;font-size:1rem}
+.futuregames-facts b{display:block;font-size:.875rem;letter-spacing:.1em;margin-bottom:14px}
+.futuregames-section{margin-top:60px}
+.futuregames-section h3{max-width:850px;font-size:clamp(28px,3.8vw,48px);font-weight:500;line-height:1.2;letter-spacing:-.035em;margin:14px 0 24px}
+.futuregames-section>p:not(.futuregames-label):not(.futuregames-note){max-width:820px;font-size:1.125rem;line-height:1.8}
+.futuregames-research{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin:32px 0}
+.futuregames-research p{font-size:1rem;line-height:1.7;margin:0;padding:24px 0;border-top:1px solid #aeb8a54d}
+.futuregames-research strong{display:block;font-size:clamp(36px,4.2vw,56px);line-height:1.2;margin-bottom:14px;letter-spacing:-.04em}
+.futuregames-note{font-size:.9375rem;line-height:1.7;max-width:820px}
+.futuregames-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:30px 0}
+.futuregames-flow li{display:flex;align-items:center;padding:18px 14px;border:1px solid rgba(238,238,218,.4);line-height:1.6;font-size:1rem;overflow-wrap:anywhere}
+.futuregames-figure{margin:32px 0 0}
+.futuregames-figure img{display:block;width:100%;height:auto;border:1px solid rgba(238,238,218,.2)}
+.futuregames-contribution{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.futuregames-contribution article{padding-top:22px;border-top:1px solid #aeb8a54d}
+.futuregames-contribution h4{font-size:1.25rem;font-weight:500;line-height:1.5;margin:0 0 16px}
+.futuregames-contribution p{font-size:1rem;line-height:1.8;margin:0}
+.futuregames-outcome{border-top:1px solid #aeb8a54d;padding-top:35px}
+.futuregames-team{margin:28px 0 0}
+.futuregames-case button:focus-visible,.futuregames-case video:focus-visible{outline:3px solid #d5e5ab;outline-offset:5px}
+@media(max-width:800px){.futuregames-case{padding:32px 20px}.futuregames-facts,.futuregames-research,.futuregames-contribution{grid-template-columns:1fr;gap:20px}.futuregames-facts p+p{border-top:1px solid #aeb8a54d;padding-top:20px}.futuregames-research{gap:0}.futuregames-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.futuregames-head h2{font-size:clamp(36px,9vw,54px)}.futuregames-section{margin-top:44px}.futuregames-film-start strong{font-size:.8125rem;padding:10px}.futuregames-film-start>span{width:54px;height:54px;font-size:21px}}
